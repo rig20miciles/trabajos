@@ -1,0 +1,46 @@
+body{
+  background: #858a04;  /* fallback for old browsers */
+background: -webkit-linear-gradient(to right, #595c02, #020202, #595c02);  /* Chrome 10-25, Safari 5.1-6 */
+background: linear-gradient(to right, #595c02, #000000, #595c02); /* W3C, IE 10+/ Edge, Firefox 16+, Chrome 26+, Opera 12+, Safari 7+ */
+
+}
+
+body{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 600px;
+
+    
+    
+}
+
+
+h2{
+   color: beige;
+    font-size: 35px;
+    margin-bottom: 20px;
+    color: rgb(255, 255, 255);
+     text-shadow: 0 0 10px #eaff01, 0 0 20px #eaff01, 0 0 40px #eaff01;
+}
+
+p{
+    color: beige;
+    text-shadow: 0 0 10px #eaff01, 0 0 20px #eaff01, 0 0 40px #eaff01;
+    
+}
+
+
+
+
+.contenedor{
+    width: 400px;
+    border: 5px solid;
+    text-align: center;
+    border: 4px solid #eaff01;
+    box-shadow: 0 0 15px #eaff01;
+}
+
+.h2{
+    color: #eaff01;
+}
